@@ -3,6 +3,7 @@
 This is a repository for Cloud Computing Club of SCSU Avatar Project 
 # Deployment Details: 
 * ## [Server Setup Basics](https://github.com/3C-SCSU/Avatar/wiki/Deployment:-Server-Setup)
+* ## [Server Troubleshooting] (https://github.com/3C-SCSU/Avatar/wiki/Server-Troubleshooting)
 
 * ## [Install MicroK8s](https://github.com/3C-SCSU/Avatar/wiki/Install-Kubernetes)
 
