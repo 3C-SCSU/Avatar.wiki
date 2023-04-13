@@ -30,7 +30,7 @@ The Cloud Computing Club currently uses two Ionos servers.
     * Check that wheel group is not commented out 
     * usermod -aG wheel {username} 
 ### Add a project folder in home directory
-     mkdir 'bci-team4'
+     mkdir 'Avatar'
      chmod -R 755 
 
  
