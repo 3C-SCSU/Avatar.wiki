@@ -6,7 +6,7 @@ A  --> Nginx  <br />
 M  --> Apache Spark <br /> 
 P  --> Rust  <br /> 
 
-
+The Cloud Computing Club currently uses two Ionos servers. 
 ## Server Setup Basic Steps  
 
 ### Create User
