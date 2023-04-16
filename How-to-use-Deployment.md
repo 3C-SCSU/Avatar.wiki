@@ -17,3 +17,9 @@ If you just want to use the files, follow the below section to run the files usi
 >  5. Access the VPS hosted Jupyter session by entering 
 
          <Your VPS IP>:10000/lab<tokenfrom step 4>
+
+## What do the Deployment files create
+
+ ### pvc.yaml
+ 
+ pvc.yaml creates a 1gi persistent volume named `notebook`. This is used to store Jupyter notebook details between sessions, and if the pod crashes should allow the notebooks to be reloaded into a new instance of the pod. If you need to back up these notebooks, the default location is: `/var/lib/containers/storage/volumes/notebook-pvc/_data`
