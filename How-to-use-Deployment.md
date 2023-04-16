@@ -5,7 +5,7 @@ If you just want to use the files, follow the below section to run the files usi
 > ## Steps: 
 > 
 >  1. Copy the `deployment` directory onto your server
->  2. First run the pvc.yaml with the command   
+>  2. First run the pvc.yaml with the command     
           `podman play kube pvc.yaml`
 >  3. Next deploy your pod with 
           podman play kube k8s.yaml
