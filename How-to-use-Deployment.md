@@ -13,7 +13,7 @@ If you just want to use the files, follow the below section to run the files usi
            podman play kube k8s.yaml
 >  4. Find the Jupyter token using 
 
-          podman logs --tail 3 <container id> 
+          podman logs --tail 3 <container id for the Jupyter container> 
 >  5. Access the VPS hosted Jupyter session by entering 
 
          <Your VPS IP>:10000/lab<tokenfrom step 4>
