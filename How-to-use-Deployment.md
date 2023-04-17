@@ -31,7 +31,7 @@ These files will allow you to launch a Jupyter notebook instance with Pyspark an
 ### k8s.yaml
   The k8s.yaml file loads two volume mounts and launches three containers. 
   
-* Volume Mount 1: ./data
+* Volume Mount 1: `./data`
     The first volume mount requires a `data` directory relatively located in the same directory as `k8s.yaml` If the `deployment` directory was copied                        from the repository the `placeholder_data` file can be replaced with any data desired in the Jupyter instance. This file is read only and cannot be altered from within the notebook. 
 
 * Volume Mount 2:  `notebook`
