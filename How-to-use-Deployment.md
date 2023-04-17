@@ -16,7 +16,7 @@ If you just want to use the files, follow the below section to run the files usi
           podman logs --tail 3 <container id for the Jupyter container> 
 >  5. Access the VPS hosted Jupyter session by entering 
 
-         <Your VPS IP>:10000/lab<tokenfrom step 4>
+         <Your VPS IP>:10000/lab<token from step 4>
 
 ## What the Deployment files do
 
