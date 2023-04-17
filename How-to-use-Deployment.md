@@ -20,7 +20,7 @@ If you just want to use the files, follow the below section to run the files usi
 
 ## What the Deployment files do
 
-These files will allow you to launch a Jupyter notebook instance with Pyspark and Tensorflow from your VPS and accessible through a web browser. Notebooks created can be saved to persistent storage on the VPS and will last between Pods. There is a read only data file for accessing data from the VPS within the notebooks. The Jupyter container is preconfigured with a connector for accessing a Google Cloud Storage data bucket.  
+These files will allow you to launch a Jupyter notebook instance with Pyspark and Tensorflow from your VPS and accessible is through a web browser. Notebooks created can be saved to persistent storage on the VPS and will last between Pods. There is a read only data file for accessing data from the VPS within the notebooks. The Jupyter container is preconfigured with a connector for accessing a Google Cloud Storage data bucket.  
 
 ## Hows Deployment works
 
