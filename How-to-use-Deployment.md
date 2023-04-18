@@ -1,7 +1,7 @@
 
 Using the deployment files will require having your server configured and either Podman or Kubernetes installed. For help with server configuration, Podman, or Kubernetes see other sections of the Wiki.
 
-If you just want to use the files, follow the below section to run the files using Podman.
+If you just want to use the files, follow the below section to run the files using Podman. An example section at the bottom walks through running and accessing the K8s.yaml. 
 
  # Steps:
 > 
@@ -36,7 +36,7 @@ If you just want to use the files, follow the below section to run the files usi
 
 # What the Deployment files do
 
-These files will allow you to launch a Jupyter notebook instance with Pyspark and Tensorflow from your VPS and accessible is through a web browser. Notebooks created can be saved to persistent storage on the VPS and will last between Pods. There is a read only data file for accessing data from the VPS within the notebooks. The Jupyter container is preconfigured with a connector for accessing a Google Cloud Storage data bucket.
+These files will allow you to launch a Jupyter notebook instance with Pyspark and Tensorflow from your VPS and accessible is through a web browser. Multiple users can connect to the same instance, and notebooks created can be saved to persistent storage on the VPS which lasts between Pods. There is a read only data file for accessing data from the VPS within the notebooks. The Jupyter container is preconfigured with a connector for accessing a Google Cloud Storage data bucket.
 
 # How Deployment works
 
@@ -101,4 +101,27 @@ Delta Lake can be added to the notebook and tested by entering these commands:
 
         df = spark.read.format("delta").load("/tmp/delta-table")
         df.show()  
+
+# Examples
+
+### Run the K8s.yaml
+![image](https://user-images.githubusercontent.com/71792574/232818740-638ad9e4-4e0b-4799-a311-084c5f708991.png)
+
+### Obtain token
+![image](https://user-images.githubusercontent.com/71792574/232818998-7c72e043-2f25-4f3c-b505-1a13b31ddcad.png)
+
+### Click Link to access browser: 
+![image](https://user-images.githubusercontent.com/71792574/232819389-1bb49a21-5824-4e9a-89b0-dff3c42a2d55.png)
+
+### Update IP to VPS IP and port from 8888 to 10000
+(Note: The following screenshots were taken from localhost, make sure to update the IP address for use on a VPS)  
+![image](https://user-images.githubusercontent.com/71792574/232819667-3054658d-0a5d-4853-a492-37fa19f997f5.png)
+
+### Notebook Session: 
+![image](https://user-images.githubusercontent.com/71792574/232820151-9cfa57bd-d4d6-4576-999f-a53a4300a0be.png)
+
+
+
+
+
 
