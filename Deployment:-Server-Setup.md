@@ -50,7 +50,11 @@ The Cloud Computing Club currently uses two Ionos servers.
 
 [reference](https://www.ionos.com/help/server-cloud-infrastructure/server-administration/creating-a-sudo-enabled-user/)
 
+# Deleting user
+
  
+![image](https://github.com/3C-SCSU/Avatar/assets/114175379/808e93d5-e05e-4f4e-a572-d543186ffe23)
+
 
 
  
