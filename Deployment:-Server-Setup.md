@@ -33,6 +33,8 @@ The Cloud Computing Club currently uses two Ionos servers.
      mkdir 'Avatar'
      chmod -R 755 
 
+# Server Connection
+https://www.youtube.com/watch?v=33dEcCKGBO4
  
 
 
