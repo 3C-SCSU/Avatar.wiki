@@ -34,6 +34,8 @@ The Cloud Computing Club currently uses two Ionos servers.
      chmod -R 755 
 
 # Server Connection
+![image](https://github.com/3C-SCSU/Avatar/assets/114175379/ccab1079-c563-4d1c-8a8c-1b5a5204578c)
+
 https://www.youtube.com/watch?v=33dEcCKGBO4
  
 
