@@ -45,6 +45,9 @@ The Cloud Computing Club currently uses two Ionos servers.
 
 [video here](https://www.youtube.com/watch?v=33dEcCKGBO4)
 
+# Adding user to group with sudo su -
+![image](https://github.com/3C-SCSU/Avatar/assets/114175379/808a8fa3-bc96-4a76-bfef-e24870b62dd8)
+
  
 
 
