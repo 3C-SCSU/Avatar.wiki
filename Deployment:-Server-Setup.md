@@ -17,7 +17,7 @@ The Cloud Computing Club currently uses two Ionos servers.
     $ passwd
     Enter a new UNIX password:
     Re-enter the new UNIX password:
-    [reference](https://www.ionos.com/digitalguide/server/configuration/change-linux-password/)
+    [reference](https://www.ionos.com/digitalguide/server/configuration/change-linux-password)
 
 ### SSH Key For user 
  From local Linux machine check if you will overwrite existing ssh key <br /> 
