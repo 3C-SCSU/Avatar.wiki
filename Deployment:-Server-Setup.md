@@ -13,7 +13,7 @@ The Cloud Computing Club currently uses two Ionos servers.
     useradd {username}
     passwd {desired passwd} 
 
-### Change User Password
+### Change User [Password](https://www.ionos.com/digitalguide/server/configuration/change-linux-password)
     $ passwd
     Enter a new UNIX password:
     Re-enter the new UNIX password:
