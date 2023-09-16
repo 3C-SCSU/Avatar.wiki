@@ -55,6 +55,8 @@ The Cloud Computing Club currently uses two Ionos servers.
  
 ![image](https://github.com/3C-SCSU/Avatar/assets/114175379/808e93d5-e05e-4f4e-a572-d543186ffe23)
 
+[reference](https://www.scaler.com/topics/how-to-delete-user-in-linux)
+
 
 
  
