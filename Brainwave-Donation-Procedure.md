@@ -49,6 +49,7 @@ Current donations should use procedure v1.02. Follow the operations procedure an
  - It may be difficult to get a good reading or placement of the headset on volunteers with thick hair or large heads
  - It may be easier and more comfortable to loosen the spikey and flat units before placing the headset on the volunteer
  - Be careful when loosening or tightening the spikey units so that the wires are not twisted or disconnected 
+ - When setting the file location for brain streamer, the data may still be saved to default location of /home/[user]/Documents/OpenBCI_GUI instead the file location you chose. Check there if you didn't see data files in your chosen location
 
 [OpenBCI documentation](https://docs.openbci.com/Software/OpenBCISoftware/GUIDocs/)
 
