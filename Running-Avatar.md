@@ -1,7 +1,7 @@
 *   If you want to use prerecorded data with the program, select playback mode in OpenBCI and open the avatar programs like normal
     *   ![image](https://github.com/3C-SCSU/Avatar/assets/45105509/64de72a2-3893-4b75-89de-e26377ebbe86)
 *   If you want to use live data from the headset, follow these instructions instead (it is highly recommended that you use Linux for this!):
-    *   Open _brainwave-prediction-app/client/brainflow1.py_
+    *   Open [brainwave-prediction-app/client/brainflow1.py](https://github.com/3C-SCSU/Avatar/blob/main/brainwave-prediction-app/client/brainflow1.py)
     *   Go to the function "read\_from\_board"
     *   Comment out the following lines near the top of the function
         *   params = BrainFlowInputParams()
