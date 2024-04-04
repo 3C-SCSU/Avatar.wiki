@@ -1,8 +1,8 @@
 This information is a bit vague, but it should give you a good start with training a new model.
 
 *   Ensure that the data you're using to train the model is clean (sometimes a few rogue files seem to make it in there)
-    *   Feel free to use _file-shuffler/utilities/label\_counter.py_ to find any non-CSV files that may be polluting your data. It will also count the columns contained by each CSV file so you can verify that they all share the same column names
-*   Once you've ensured the data's integrity, make a script that will read in the CSV files and train the model (Stick as close to the script at _server/413\_will\_sara\_training\_nb.ipynb_ to ensure your model works)
+    *   Feel free to use [file-shuffler/utilities/label\_counter.py](https://github.com/3C-SCSU/Avatar/blob/main/file-shuffler/utilities/label_counter.py) to find any non-CSV files that may be polluting your data. It will also count the columns contained by each CSV file so you can verify that they all share the same column names
+*   Once you've ensured the data's integrity, make a script that will read in the CSV files and train the model (Stick as close to the script at [server/413_will_sara_training_nb.ipynb](https://github.com/3C-SCSU/Avatar/blob/main/server/413_will_sara_training_nb.ipynb) to ensure your model works)
     *   Read in CSV data from each folder
         *   Make sure you skip the first row, since that just contains the headers
         *   Something like this is best for reading one CSV file at a time: df = pd.read\_csv(filename, header=None, skiprows=1, names=\[f'\_c{x}' for x in range(32)\] + \['label'\])
