@@ -9,10 +9,11 @@
 * Fill out the required information to create your account, including your email address, password, and company name if applicable.
 * Agree to the terms of service and privacy policy.
 
-1. Verify Your Email: 
-> After signing up, Wasabi will send a verification email to the email address you provided. Open the email and click on the verification link to confirm your email address.
+3. Verify Your Email: 
+* After signing up, Wasabi will send a verification email to the email address you provided. Open the email and click on the verification link to confirm your email address.
 
-Log In to Your Account: Once your email is verified, log in to your Wasabi account using the credentials you provided during sign-up.
+4.Log In to Your Account: 
+*Once your email is verified, log in to your Wasabi account using the credentials you provided during sign-up.
 
 Navigate to the Wasabi Console: After logging in, you'll be taken to the Wasabi console, where you can manage your storage buckets and settings.
 
