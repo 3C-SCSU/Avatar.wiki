@@ -45,37 +45,37 @@
 10. Login to VPS Server 
 
 11. Configure s3cmd to connect from VPS server to Wasabi S3 bucket 
- s3cmd –configure
-We need to enter Access key, Secret Key, Default Region, S3 Endpoint during Configuration we can check the connectivity    
+*  s3cmd –configure
+* We need to enter Access key, Secret Key, Default Region, S3 Endpoint during Configuration we can check the connectivity    
 
 12. To Create folders (use mkdir) and check the files in the path for the files (ls)
- mkdir
- ls 
+*  mkdir
+*  ls 
 
 13. To Check the Wasabi S3 bucket folders and path
- s3cmd ls s3://bucketname
+*  s3cmd ls s3://bucketname
 
 14. To Check the VPS folders and path
- ls
- ls -l /filepath
+*  ls
+*  ls -l /filepath
 
 15. Check the permission, Add your user to the groups if not added. Enter ls -ld so you see the owner 
- ls -ld
+*  ls -ld
 
 16. To add user to a group
- sudo usermod -ag group username
+*  sudo usermod -ag group username
 
 17. To check the groups you have access
-  groups username
+*   groups username
 
 18. Get the file from Wasabi S3 Bucket to IONOS Server
-Download from s3 to VPS
-  s3cmd get s3path/filename vpspath/filename
-Upload from VPS to S3
-  s3cmd put s3path/filename vpspath/filename
+* Download from s3 to VPS
+*   s3cmd get s3path/filename vpspath/filename
+* Upload from VPS to S3
+*   s3cmd put s3path/filename vpspath/filename
 
 19. To see the files added by user 
- find /path -user username
+*  find /path -user username
 
 20. To create a file or to see the content of file use nano
- nano filename
+*  nano filename
