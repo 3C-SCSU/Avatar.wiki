@@ -5,9 +5,9 @@
 1. Go to the Wasabi website (https://wasabi.com/) in your web browser.
 
 2. Sign Up for an Account:
-* * Click on the "Sign Up" or "Get Started" button on the homepage.
-* * Fill out the required information to create your account, including your email address, password, and company name if applicable.
-* * Agree to the terms of service and privacy policy.
+* Click on the "Sign Up" or "Get Started" button on the homepage.
+* Fill out the required information to create your account, including your email address, password, and company name if applicable.
+* Agree to the terms of service and privacy policy.
 
 Verify Your Email: After signing up, Wasabi will send a verification email to the email address you provided. Open the email and click on the verification link to confirm your email address.
 
