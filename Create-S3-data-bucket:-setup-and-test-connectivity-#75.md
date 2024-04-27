@@ -1,6 +1,6 @@
 # Create S3 Data Bucket: Setup and Test Connectivity 75
 
-# Creating a S3 Wasabi Account 
+## Creating a S3 Wasabi Account 
 
 1. Go to the Wasabi website (https://wasabi.com/) in your web browser.
 
@@ -9,7 +9,8 @@
 * Fill out the required information to create your account, including your email address, password, and company name if applicable.
 * Agree to the terms of service and privacy policy.
 
-Verify Your Email: After signing up, Wasabi will send a verification email to the email address you provided. Open the email and click on the verification link to confirm your email address.
+1. Verify Your Email: 
+> After signing up, Wasabi will send a verification email to the email address you provided. Open the email and click on the verification link to confirm your email address.
 
 Log In to Your Account: Once your email is verified, log in to your Wasabi account using the credentials you provided during sign-up.
 
