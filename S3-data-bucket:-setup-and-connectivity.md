@@ -1,8 +1,6 @@
-# Create S3 Data Bucket: Setup and Test Connectivity 75
+## Have a S3 Data bucket 
 
-## Creating a S3 Wasabi Account 
-
-1. Go to the Wasabi website (https://wasabi.com/) in your web browser.
+1. E.g. Go to the Wasabi website (https://wasabi.com/) in your web browser.
 
 2. Sign Up for an Account:
 * Click on the "Sign Up" or "Get Started" button on the homepage.
