@@ -1,4 +1,4 @@
-## Have a S3 Data bucket 
+## Have a S3 Data bucket provider
 
 1. E.g. Go to the Wasabi website (https://wasabi.com/) in your web browser.
 
