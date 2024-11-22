@@ -10,7 +10,7 @@ Linux Setup: Configuring network settings, naming the system, setting a password
 
 The outcome demonstrates a fully functional Linux environment on a Chromebook. Reference materials include technical PPT and video tutorials.
 
-https://youtu.be/rT37-oJCL58?feature=shared
+[![Watch the video](http://img.youtube.com/vi/rT37-oJCL58/0.jpg)](https://www.youtube.com/watch?v=rT37-oJCL58)
 
 Commands for Installing Linux on a Chromebook
 
