@@ -14,7 +14,8 @@ The BrainWaveAnalysis R6 class in R is designed to analyze and visualize brain w
 **Define the Class**
 * Use the provided R script to define the BrainWaveAnalysis class in your R environment. Copy and paste the code from the repository.
 
-* Initialize the Class:Create an instance of the BrainWaveAnalysis class by specifying the directory path containing the CSV files:
+**Initialize the Class:**
+* Create an instance of the BrainWaveAnalysis class by specifying the directory path containing the CSV files:
      analysis <- BrainWaveAnalysis$new("/Avatar/plots/plot_waves/brainwaves-csv/backward")
 
 **Methods Overview: The class performs the following steps automatically**
