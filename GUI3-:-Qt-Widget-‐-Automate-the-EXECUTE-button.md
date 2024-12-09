@@ -15,7 +15,6 @@
      3. In execute_prediction
            1. Add if-else for distinguishing between automatic and manual execution
 
-
 Original Behavior:
 1. Required manual execution of the Execute button
 2. No automation for valid commands
@@ -26,4 +25,6 @@ Updated Behavior:
 2. Retains manual execution for invalid commands
 3. Log the type of execution in the flight log (automatic vs. manual)
 
-Demonstration Video: https://www.youtube.com/watch?v=8C2wC86lYoc
+Demonstration Video
+[![Watch the video](http://img.youtube.com/vi/8C2wC86lYoc/0.jpg)](https://www.youtube.com/watch?v=8C2wC86lYoc)
+
