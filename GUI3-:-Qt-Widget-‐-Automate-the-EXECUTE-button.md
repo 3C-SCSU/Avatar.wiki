@@ -26,5 +26,7 @@ Updated Behavior:
 3. Log the type of execution in the flight log (automatic vs. manual)
 
 Demonstration Video
+
+
 [![Watch the video](http://img.youtube.com/vi/8C2wC86lYoc/0.jpg)](https://www.youtube.com/watch?v=8C2wC86lYoc)
 
