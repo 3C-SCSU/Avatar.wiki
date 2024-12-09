@@ -17,5 +17,5 @@
   * Triggered whenever `current_prediction_label` changes in the backend.
   * Ensures the "Not What I Was Thinking" button reflects the most recent prediction or user input.
 
-Demo of the code changes required* :  
+Demo of the code changes:  
 [![Watch the video](http://img.youtube.com/vi/4boWM6esa08/0.jpg)](https://www.youtube.com/watch?v=4boWM6esa08)
