@@ -43,7 +43,4 @@ Future Development:
      3. Automate processing tasks
 
 Demonstration Video:
-
-http://img.youtube.com/vi/Abuv-JVCgic/0.jpg
-https://www.youtube.com/watch?v=Abuv-JVCgic
-
+(http://img.youtube.com/vi/Abuv-JVCgic/0.jpg)](https://www.youtube.com/watch?v=Abuv-JVCgic)
