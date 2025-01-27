@@ -1,4 +1,4 @@
-# Avatar GUI3.py - Brainwave Reading Tab Implementation (using QtCreator) 
+# Brainwave Reading Tab (using QtCreator) 
 
 
 * Download and Install Qt  
