@@ -57,5 +57,6 @@ If you encounter a `failed to initialize board` error:
 
 - ## Retry
 - Run the application again and start a new session
+- NOTE: `**do not run as sudo! Otherwise it will not work.**`
 
 **If the issue persists, report it [here](https://github.com/3C-SCSU/Avatar/issues/new)**
