@@ -5,4 +5,5 @@ Code implemented for attaining compliance with the IRB Human Research Subject re
 File shuffler feature added
 https://github.com/3C-SCSU/Avatar/pull/16
 
+https://github.com/3C-SCSU/Avatar/tree/main/file-unify-labels#readme
 [Automation: unify CSV files by thought](https://www.youtube.com/watch?v=J5JI_SrRVtA)
