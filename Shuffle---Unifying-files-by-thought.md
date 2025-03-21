@@ -1,3 +1,6 @@
+**File Management Automation**
+
+Code implemented for attaining compliance with the IRB Human Research Subject regulations.
 
 File shuffler feature added
 https://github.com/3C-SCSU/Avatar/pull/16
