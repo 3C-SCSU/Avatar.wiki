@@ -13,7 +13,7 @@
         *   board = BoardShim(BoardIds.CYTON\_DAISY\_BOARD.value, params)
         *   ![image](https://github.com/3C-SCSU/Avatar/assets/45105509/788708f0-9a86-4792-bf9d-86291595edbe)
     *   Go to the OpenBCI GUI, select "Cyton", select “Serial (from Dongle)”, set the channel count to 16, and press the manual button in the "serial connect" box
-        *   ![](https://33333.cdn.cke-cs.com/kSW7V9NHUXugvhoQeFaf/images/43e225279e931d9aaf787591e2e3c227822110326347fbcf.png)
+       
     *   Choose the serial/com port that the dongle is using and copy the name. It usually looks something like "/dev/ttyUSB0"
     *   Replace the existing string in the following line to match the one you copied
         *   params.serial\_port = "COPIED VALUE GOES HERE"
