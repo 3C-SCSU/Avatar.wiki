@@ -47,3 +47,8 @@ If the mode is live, it connects to the real EEG board.
 
 init_synthetic_board() is for testing without hardware.
 init_live_board() is for connecting to the real OpenBCI Cyton-Daisy board.
+
+
+Demo : 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/jKpCWUOtTWA/0.jpg)](https://www.youtube.com/watch?v=jKpCWUOtTWA)
