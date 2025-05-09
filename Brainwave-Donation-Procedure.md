@@ -7,6 +7,10 @@ Donations require at least two users.
 ## Current Procedure
 Current donations should use procedure v1.03. Follow the operations procedure and have the volunteer record data by mentally thinking of giving voice command following Operation Procedure v1.03 
 
+## Saving Brain Waves
+
+[![Video Demonstration](https://img.youtube.com/vi/Ie79rWotpCs/0.jpg)](https://www.youtube.com/watch?v=Ie79rWotpCs)
+
 ### Operations Procedure - v1.03
  1. Place Volunteer on a chair in front of the central table in the BCI lab, facing the command card on the table. 
  2. Complete [*Headset Preparations*](#headset-preparations) outlined below
