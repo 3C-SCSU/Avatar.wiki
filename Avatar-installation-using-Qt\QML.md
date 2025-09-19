@@ -10,7 +10,62 @@
 8. sudo apt install qt6-base-dev
 9. sudo apt install qtcreator
 
-## To execute Version - I : brainwave-prediction-app/GUI.py
+
+## To execute Version: Avatar/GUI5.py
+
+1. Login to terminal
+
+2. clone the Avatar Repository
+
+* git clone https://github.com/3C-SCSU/Avatar.git
+
+3. Change the Directory to Avatar 
+* cd Avatar
+
+4. check the files in the directory 
+* ls -l
+
+5. execute the command in terminal 
+* python3 GUI5.py
+
+6. Opens the GUI with the tabs
+
+7. Displays the GUI with the tabs
+
+* GUI Title : GUI5.py
+* Tab 1 : BraineWave Reading
+* Tab 2 : Manual Drone Control
+* Tab 3 : Transfer Data
+
+#
+# Deprecated
+Instead of relying on outdated versions of Avatar, it's best to use the latest version available. This ensures you're working with the most current features and updates.
+
+## To execute Version: Avatar/GUI3.py
+
+1. Login to terminal
+
+2. clone the Avatar Repository
+* git clone https://github.com/3C-SCSU/Avatar.git
+
+3. Change the Directory to Avatar 
+* cd Avatar
+
+4. check the files in the directory 
+* ls -l
+
+5. execute the command in terminal 
+* python3 GUI3.py
+
+6. Displays the GUI with the tabs
+
+* GUI Title : Avatar Project
+* Tab 1 : BraineWave Reading
+* Tab 2 : Manual Drone Control
+* Tab 3 : Transfer Data
+
+
+## To execute Version: brainwave-prediction-app/GUI.py
 
 1. Login to terminal
 
@@ -39,54 +94,3 @@
 * Tab 2 : Transfer Data
 * Tab 3 : Manual Drone Control
 * Tab 4 : Holding Patterns
-
-## To execute Version - II : Avatar/GUI3.py
-
-1. Login to terminal
-
-2. clone the Avatar Repository
-* git clone https://github.com/3C-SCSU/Avatar.git
-
-3. Change the Directory to Avatar 
-* cd Avatar
-
-4. check the files in the directory 
-* ls -l
-
-5. execute the command in terminal 
-* python3 GUI3.py
-
-6. Displays the GUI with the tabs
-
-* GUI Title : Avatar Project
-* Tab 1 : BraineWave Reading
-* Tab 2 : Manual Drone Control
-* Tab 3 : Transfer Data
-
-
-## To execute Version - III : Avatar/GUI5.py
-
-1. Login to terminal
-
-2. clone the Avatar Repository
-
-* git clone https://github.com/3C-SCSU/Avatar.git
-
-3. Change the Directory to Avatar 
-* cd Avatar
-
-4. check the files in the directory 
-* ls -l
-
-5. execute the command in terminal 
-* python3 GUI5.py
-
-6. Opens the GUI with the tabs
-
-7. Displays the GUI with the tabs
-
-* GUI Title : GUI5.py
-* Tab 1 : BraineWave Reading
-* Tab 2 : Manual Drone Control
-* Tab 3 : Transfer Data
-
