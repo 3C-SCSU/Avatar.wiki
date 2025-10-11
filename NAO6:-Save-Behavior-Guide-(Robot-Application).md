@@ -55,3 +55,9 @@ Once the upload is complete:
 - Make sure your robot is **connected** to Choregraphe (via Ethernet or Wi-Fi) before saving.  
 - Saved behaviors remain **stored on the robot** and can run without a computer.  
 - If you modify the behavior, re-upload it using the same process to replace the older version.
+
+
+### Video Tutorial 
+
+https://github.com/user-attachments/assets/72e8861d-c721-4432-bce9-45971cdad9d8
+
