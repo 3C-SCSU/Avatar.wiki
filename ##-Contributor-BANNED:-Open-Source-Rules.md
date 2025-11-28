@@ -1,4 +1,4 @@
-## 🚫 Understanding Ethics in Open-Source Development 
+## 🚨🚫💻 Understanding Ethics in Open-Source Development 
 
 ### 🔒 Key Reasons for a Ban
 
