@@ -29,9 +29,7 @@ Many projects adopt a **Code of Conduct** (like the Contributor Covenant) to def
 
 ### 🚫 Contribution Misrepresentation
 
-### 📚 What is Authorship Misrepresentation?
-
-
+* 📚 What is Authorship Misrepresentation?
 
 ---
 
@@ -52,7 +50,7 @@ This ethical violation can manifest in several ways, particularly in academic, p
 
 ---
 
-### What The Problem Means
+### ⚠️ What The Problem Means
 
 This issue is a technical artifact of version control tools that obscures the true history of contribution.
 
@@ -92,8 +90,6 @@ Maintaining clear attribution is essential for:
 * **Fair Credit:** Ensuring every contributor receives proper recognition for their intellectual work.
 * **Onboarding:** Helping new contributors quickly identify the original logic authors for questions or bug fixes.
 * **Code Ownership:** Clearly defining where expertise lies within the team for maintenance and evolution of the codebase.
-
-#### 🚫 Contribuition Misrepresentation
 
 ---
 
