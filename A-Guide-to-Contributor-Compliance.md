@@ -118,4 +118,4 @@ Authorship misrepresentation is considered a severe ethical breach because it un
 * **Professional:** Loss of employment, damage to professional reputation, or legal action.
 * **Open Source/Technical:** Loss of trust within the community, contributor bans, and difficulty maintaining the codebase due to confusion over original responsibility.
 ---
-> **🔑 Takeaway:** Before contributing, always read the project's **README**, **CONTRIBUTING.md**, and **Code of Conduct** to ensure your actions align with community and technical expectations.
+> **🔑 Takeaway:** Before contributing, always read the project's **README**, **CONTRIBUTING.md**, and **Code of Conduct** to ensure your actions align with community and technical expectations. 🔒
