@@ -33,7 +33,7 @@ Many projects adopt a **Code of Conduct** (like the Contributor Covenant) to def
 
 ---
 
-### Types of Authorship Misrepresentation
+### 🔥 Types of Authorship Misrepresentation
 
 This ethical violation can manifest in several ways, particularly in academic, professional, and open-source environments:
 
