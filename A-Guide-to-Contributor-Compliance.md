@@ -29,13 +29,9 @@ Many projects adopt a **Code of Conduct** (like the Contributor Covenant) to def
 
 ### 🚫 Contribution Misrepresentation
 
-* 📚 What is Authorship Misrepresentation?
-
----
-
 ### 🔥 Types of Authorship Misrepresentation
 
-This ethical violation can manifest in several ways, particularly in academic, professional, and open-source environments:
+📚 What is Authorship Misrepresentation? This ethical violation can manifest in several ways, particularly in academic, professional, and open-source environments:
 
 * **Plagiarism:** This is the most common form, involving **presenting someone else's work or ideas as your own** without proper acknowledgment or citation. This includes copying text, code, images, or even concepts.
 * **Ghost Authorship:** This happens when a **significant contributor to a work is completely omitted** from the author list.
