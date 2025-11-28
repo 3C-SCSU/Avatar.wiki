@@ -112,7 +112,7 @@ Within the open source community, performing such a disruptive change without co
 
 ---
 
-### ⚖️ Consequences
+### 💣 Consequences
 
 Authorship misrepresentation is considered a severe ethical breach because it undermines the integrity of intellectual property and fair credit. The consequences can include:
 
