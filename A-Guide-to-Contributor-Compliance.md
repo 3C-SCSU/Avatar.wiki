@@ -2,7 +2,7 @@
 
 ### 🔒 Key Reasons for a Ban
 
-* A Contributor BANNED: 🚨 Open Source Rules 💻
+* 🚨 Open Source Rules 💻
 
 Open-source projects thrive on community collaboration, but maintaining a healthy, productive, and secure environment requires clear boundaries. Project **maintainers** and **GitHub** reserve the right to ban contributors who violate established rules or engage in harmful activities.
 
