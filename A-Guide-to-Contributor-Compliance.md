@@ -17,7 +17,8 @@ The grounds for removal generally fall into three categories: violations of soci
 Many projects adopt a **Code of Conduct** (like the Contributor Covenant) to define expected social behavior. Violations of this code are serious and directly disrupt the community's well-being.
 
 
-* **Contribution Misrepresentation:** Authorship misrepresentation occurs when **credit for creating intellectual or creative work is inaccurately assigned**, either by claiming credit for work you didn't do, or by failing to give credit to those who actually contributed, or by other means - like **_unnecessarily reformatting existing code_**.
+* **Contribution Misrepresentation:** Authorship Misrepresentation refers to the act of inaccurately assigning credit for intellectual or creative output. Misrepresentation typically arises from one of three areas: claiming credit for work not performed, failing to properly attribute actual contributors, or utilizing technical manipulation—such as unnecessarily reformatting existing code—to obscure the true history of authorship.
+
 * **Harassment & Attacks:** Engaging in **public or private harassment**, **personal or political attacks**, or making **insulting or derogatory comments**.
 * **Inappropriate Content:** The use of **sexualized language or imagery** in issues, comments, or pull requests.
 * **Publishing Private Information:** Sharing another person's **personal information (doxing)** without their explicit, documented permission.
