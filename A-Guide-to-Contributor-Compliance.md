@@ -2,6 +2,8 @@
 
 ### 🔒 Key Reasons for a Ban
 
+* A Contributor BANNED: 🚨 Open Source Rules 💻
+
 Open-source projects thrive on community collaboration, but maintaining a healthy, productive, and secure environment requires clear boundaries. Project **maintainers** and **GitHub** reserve the right to ban contributors who violate established rules or engage in harmful activities.
 
 A ban is typically an escalated measure taken for sustained, severe, or malicious behavior. Enforcement often follows a **tiered approach**, starting with private warnings before escalating to a **temporary** or **permanent ban**.
