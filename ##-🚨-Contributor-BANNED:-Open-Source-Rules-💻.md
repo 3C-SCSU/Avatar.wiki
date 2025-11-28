@@ -1,5 +1,3 @@
-# 🚨 Contributor BANNED: Open Source Rules 💻
-
 ## 🚫 Understanding Ethics in Open-Source Development 
 
 ### 🔒 Key Reasons for a Ban
