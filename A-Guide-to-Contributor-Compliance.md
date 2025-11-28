@@ -27,7 +27,7 @@ Many projects adopt a **Code of Conduct** (like the Contributor Covenant) to def
 
 ---
 
-### 🚫 Contribution Misrepresentation
+### 🤯 Contribution Misrepresentation
 
 #### 🔥 Types of Authorship Misrepresentation
 
