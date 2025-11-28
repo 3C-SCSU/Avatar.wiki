@@ -93,6 +93,12 @@ These issues relate to a contributor's ability or willingness to work within the
 * **Ignoring Contribution Guidelines:** Submitting significant, **major changes** (like an entirely new workflow or large feature) **without prior discussion** or strictly following the project's established contribution process (e.g., submitting a formal proposal first).
 * **Lack of Post-Merge Support:** Expecting maintainers to assume all responsibility for subsequent **bug fixes** or **support** related to a newly merged feature that the contributor introduced.
 
+---
+
+### ⭐ Our Project Stance
+
+**The Avatar project highly values the integrity of contribution history and proper authorship attribution.** Automated changes, like large-scale reformatting, are necessary but **must** follow the guidelines below to ensure fairness and transparency. Failure to follow these steps may result in the rejection of a Pull Request (PR) or disciplinary action.
+
 ***
 
 ### ⚖️ Ethical & Community Impact
@@ -102,12 +108,6 @@ Within the open source community, performing such a disruptive change without co
 * **Lack of Respect for Authorship:** It demonstrates a disregard for the **proper attribution** and hard work of the original developers by burying their efforts in the most accessible views of the project history.
 * **Violation of Community Norms:** Open source thrives on **transparency** and **fair attribution**. Making a massive, non-substantive change without a clear rationale and adherence to mitigation strategies goes against established social and development norms.
 * **Increased Conflict and Maintenance Overhead:** This action creates practical problems for maintenance, as `git blame` points to the reformatting contributor instead of the original author, slowing down debugging and code review.
-
----
-
-### ⭐ Our Project Stance
-
-**The Avatar project highly values the integrity of contribution history and proper authorship attribution.** Automated changes, like large-scale reformatting, are necessary but **must** follow the guidelines below to ensure fairness and transparency. Failure to follow these steps may result in the rejection of a Pull Request (PR) or disciplinary action.
 
 ---
 
