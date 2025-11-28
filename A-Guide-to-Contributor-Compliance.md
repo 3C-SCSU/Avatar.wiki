@@ -56,16 +56,6 @@ This issue is a technical artifact of version control tools that obscures the tr
 
 ---
 
-### ⚖️ Ethical & Community Impact
-
-Within the open source community, performing such a disruptive change without consensus is widely considered **unethical** and **disrespectful** to the original contributors.
-
-* **Lack of Respect for Authorship:** It demonstrates a disregard for the **proper attribution** and hard work of the original developers by burying their efforts in the most accessible views of the project history.
-* **Violation of Community Norms:** Open source thrives on **transparency** and **fair attribution**. Making a massive, non-substantive change without a clear rationale and adherence to mitigation strategies goes against established social and development norms.
-* **Increased Conflict and Maintenance Overhead:** This action creates practical problems for maintenance, as `git blame` points to the reformatting contributor instead of the original author, slowing down debugging and code review.
-
----
-
 ### ✅ Mandatory Procedure for Large-Scale Automated Changes
 
 To avoid this ethical pitfall and maintain a clean project history, contributors **must** adhere to the following steps:
@@ -112,7 +102,15 @@ These issues relate to a contributor's ability or willingness to work within the
 
 ***
 
+### ⚖️ Ethical & Community Impact
 
+Within the open source community, performing such a disruptive change without consensus is widely considered **unethical** and **disrespectful** to the original contributors.
+
+* **Lack of Respect for Authorship:** It demonstrates a disregard for the **proper attribution** and hard work of the original developers by burying their efforts in the most accessible views of the project history.
+* **Violation of Community Norms:** Open source thrives on **transparency** and **fair attribution**. Making a massive, non-substantive change without a clear rationale and adherence to mitigation strategies goes against established social and development norms.
+* **Increased Conflict and Maintenance Overhead:** This action creates practical problems for maintenance, as `git blame` points to the reformatting contributor instead of the original author, slowing down debugging and code review.
+
+---
 
 ### ⚖️ Consequences
 
