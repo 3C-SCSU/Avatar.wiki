@@ -39,12 +39,6 @@ Many projects adopt a **Code of Conduct** (like the Contributor Covenant) to def
 
 ---
 
-### ⭐ Our Project Stance
-
-**The Avatar project highly values the integrity of contribution history and proper authorship attribution.** Automated changes, like large-scale reformatting, are necessary but **must** follow the guidelines below to ensure fairness and transparency. Failure to follow these steps may result in the rejection of a Pull Request (PR) or disciplinary action.
-
----
-
 ### ⚠️ What The Problem Means
 
 This issue is a technical artifact of version control tools that obscures the true history of contribution.
@@ -108,6 +102,12 @@ Within the open source community, performing such a disruptive change without co
 * **Lack of Respect for Authorship:** It demonstrates a disregard for the **proper attribution** and hard work of the original developers by burying their efforts in the most accessible views of the project history.
 * **Violation of Community Norms:** Open source thrives on **transparency** and **fair attribution**. Making a massive, non-substantive change without a clear rationale and adherence to mitigation strategies goes against established social and development norms.
 * **Increased Conflict and Maintenance Overhead:** This action creates practical problems for maintenance, as `git blame` points to the reformatting contributor instead of the original author, slowing down debugging and code review.
+
+---
+
+### ⭐ Our Project Stance
+
+**The Avatar project highly values the integrity of contribution history and proper authorship attribution.** Automated changes, like large-scale reformatting, are necessary but **must** follow the guidelines below to ensure fairness and transparency. Failure to follow these steps may result in the rejection of a Pull Request (PR) or disciplinary action.
 
 ---
 
