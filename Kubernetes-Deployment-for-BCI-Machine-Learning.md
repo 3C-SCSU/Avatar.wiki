@@ -68,8 +68,9 @@ This infrastructure removes hardware barriers and accelerates BCI research at SC
 
 ---
 
-## **Demo**
-#### Watch the video presentation and demo here: https://youtu.be/zONppmjjC2o
+## **Presentation and Demo**
+[![Video Presentation and Demo](https://img.youtube.com/vi/zONppmjjC2o/0.jpg)](https://youtu.be/zONppmjjC2o)
+Original Author: Simon Kuforiji
 
 ---
 
