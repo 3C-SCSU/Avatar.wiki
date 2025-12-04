@@ -12,4 +12,4 @@ This section has information related to general server set up operations and how
 * ## [Paired Data Shuffling](https://github.com/j-knudson/Brain-Computer-Interface/wiki/Data-Shuffling-and-IRB-Compliance)
 
 # Kubernetes and JupyterHub: 
-* ## [Kubernetes Cluster Deployment for ML Training](https://github.com/3C-SCSU/Avatar/wiki/Kubernetes-And-JupyterHub)
+* ## [Kubernetes Deployment for BCI Machine Learning](https://github.com/3C-SCSU/Avatar/wiki/Kubernetes-Deployment-for-BCI-Machine-Learning)
