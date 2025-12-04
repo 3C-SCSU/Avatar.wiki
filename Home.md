@@ -11,3 +11,5 @@ This section has information related to general server set up operations and how
 # Data Scripts: 
 * ## [Paired Data Shuffling](https://github.com/j-knudson/Brain-Computer-Interface/wiki/Data-Shuffling-and-IRB-Compliance)
 
+# Kubernetes and JupyterHub: 
+* ## [Kubernetes Deployment for JupterHub Training](https://github.com/3C-SCSU/Avatar/wiki/Kubernetes-For-JupyterHub)
