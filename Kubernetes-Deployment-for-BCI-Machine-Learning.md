@@ -1,4 +1,5 @@
-# **Kubernetes Deployment for BCI Machine Learning — Avatar Project**
+**Author:** Simon Kuforiji  
+**Email:** simon.kuforiji@go.stcloudstate.edu
 
 ## **Overview**
 
