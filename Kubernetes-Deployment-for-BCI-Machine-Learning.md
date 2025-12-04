@@ -1,5 +1,5 @@
 **Author:** Simon Kuforiji  
-**Email:** simon.kuforiji@go.stcloudstate.edu
+**Email:** simonkuforiji@gmail.com
 
 ## **Overview**
 
